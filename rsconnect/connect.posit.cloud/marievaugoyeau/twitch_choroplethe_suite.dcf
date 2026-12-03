@@ -1,0 +1,13 @@
+name: twitch_choroplethe_suite
+title: twitch_choroplethe_suite
+username: marievaugoyeau
+account: marievaugoyeau
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a2089b-d0d4-c809-0130-aab6442c5fd9
+bundleId:
+url: https://connect.posit.cloud/marievaugoyeau/content/01a2089b-d0d4-c809-0130-aab6442c5fd9
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: _brand.yml|_quarto.yml|exploration_donnees.pdf|exploration_donnees.qmd|img/logo_quarto.png|img/maquette.jpg|readme.md
