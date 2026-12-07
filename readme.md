@@ -1,16 +1,13 @@
-Ce dossier a été créé pour le direct réalisé sur Twitch le 12 octobre 2026 à 14h : <https://www.twitch.tv/videos/2898786046>
+Ce dossier a été créé pour le direct réalisé sur Twitch le 23 novembre 2026 à 14h : <https://www.twitch.tv/videos/2938383273>
 
-Lors de ce direct j'ai présenté comment **Réaliser un choroplèthe avec `{ggplot2}` dans une appli `shiny`**  
+Lors de ce direct j'ai présenté comment **améliorer une appli shiny en la documentant puis comment la publier**  
 
-Les étapes principales :  
-➡️ importer des données en ligne (depuis le [site de l'odré](https://odre.opendatasoft.com/explore/dataset/registre-national-installation-production-stockage-electricite-agrege/information/?disjunctive.departement&disjunctive.region&disjunctive.epci&disjunctive.filiere&disjunctive.technologie&disjunctive.combustiblessecondaires&disjunctive.combustible&disjunctive.gestionnaire&disjunctive.regime&sort=codeinseecommune))
-🧹 les préparer -> Utilisation de `{dplyr}` pour obtenir un tabelau résumé  
-🗺️ récupérer un fond de carte et concaténer avec les données  
-🎨 créer le choroplèthe avec `{ggplot2}`
-🔁 l'intégrer dans une appli pour le rendre réactif
+Les étapes principales :\
+⬇️ Récupérer le code de l'appli sur GitHub  
+✍️ Ajout d'information et d'une fenêtre pop-up  
+📖 Publier sur `Posit Cloud`  
 
-
-[L'article est disponible sur le blog](https://marievaugoyeau.fr/posts/choroplethe) pour plus de détails.    
+[L'article est disponible sur le blog](https://marievaugoyeau.fr/posts/choroplethe_suite) pour plus de détails.
 
 Pour plus d'information, [contactes moi](mailto:contact@marievaugoyeau.fr) ou [abonnes toi à ma newsletter](https://mvaugoyeau.kessel.media/?source_type=social_network) !
 
